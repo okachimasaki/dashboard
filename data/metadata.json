@@ -3,45 +3,45 @@
     "cpi": {
       "latest_observation": "2026-10-01",
       "source": "IMF, Consumer Price Index (CPI) dataflow: JPN.CPI._T.IX.M, USA.CPI._T.IX.M (all items, index)",
-      "last_success_utc": "2026-12-05T03:59:51+00:00"
+      "last_success_utc": "2026-12-06T03:38:27+00:00"
     },
     "usdjpy": {
       "latest_observation": "2026-11-01",
       "source": "Bank of Japan, Time-Series Data Search, FM08 / FXERM07 (Tokyo market, 17:00 JST, monthly average)",
-      "last_success_utc": "2026-12-05T03:59:51+00:00"
+      "last_success_utc": "2026-12-06T03:38:27+00:00"
     },
     "rer": {
       "latest_observation": "2026-09-01",
       "source": "Computed: RER = S x P_US / P_JP, rebased 2020 average = 100. S (yen per USD): Bank of Japan, Time-Series Data Search, FM08 / FXERM07 (Tokyo market, 17:00 JST, monthly average). P: IMF CPI, JPN.CPI._T.IX.M and USA.CPI._T.IX.M",
-      "last_success_utc": "2026-12-05T03:59:51+00:00"
+      "last_success_utc": "2026-12-06T03:38:27+00:00"
     },
     "inflation": {
       "latest_observation": "2026-10-01",
       "source": "Statistics Bureau of Japan, Consumer Price Index (all items, national), y/y %, 2025 base, via Statistics Dashboard API (indicator 0703010601010030000)",
-      "last_success_utc": "2026-12-05T03:59:51+00:00"
+      "last_success_utc": "2026-12-06T03:38:27+00:00"
     },
     "real_wage": {
       "latest_observation": "2026-09-01",
       "source": "MHLW Monthly Labour Survey via Statistics Bureau of Japan Statistics Dashboard API, indicator 0302030201010030010: real wage index (total cash earnings), y/y %, establishments with 5+ employees",
-      "last_success_utc": "2026-12-05T03:59:51+00:00"
+      "last_success_utc": "2026-12-06T03:38:27+00:00"
     },
     "jgb10y": {
       "latest_observation": "2026-12-03",
       "source": "Ministry of Finance Japan, JGB Interest Rate (constant maturity), 10Y, daily CSV",
-      "last_success_utc": "2026-12-05T03:59:51+00:00"
+      "last_success_utc": "2026-12-06T03:38:27+00:00"
     },
     "gdp": {
       "latest_observation": "2026-07-01",
       "source": "OECD Quarterly National Accounts (DF_QNA_EXPENDITURE_GROWTH_OECD), Japan real GDP (chain-linked volume, SA); G1 = q/q % (not annualized), GY = y/y %. Underlying source: Cabinet Office (ESRI)",
-      "last_success_utc": "2026-12-05T03:59:51+00:00"
+      "last_success_utc": "2026-12-06T03:38:27+00:00"
     },
     "unemployment": {
       "latest_observation": "2026-10-01",
       "source": "Statistics Bureau of Japan, Labour Force Survey, via Statistics Dashboard API, indicator 0301010000020020010: unemployment rate (both sexes), seasonally adjusted",
-      "last_success_utc": "2026-12-05T03:59:51+00:00"
+      "last_success_utc": "2026-12-06T03:38:27+00:00"
     }
   },
-  "last_run_utc": "2026-12-05T03:59:51+00:00",
+  "last_run_utc": "2026-12-06T03:38:27+00:00",
   "last_run_status": "SUCCESS",
-  "last_successful_refresh_utc": "2026-12-05T03:59:51+00:00"
+  "last_successful_refresh_utc": "2026-12-06T03:38:27+00:00"
 }
